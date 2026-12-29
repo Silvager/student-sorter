@@ -58,7 +58,7 @@ function StartScreen({onComputedData, onInfoScreen, onInstructionsScreen, onOutp
       }
     return (
     <div id="startScreenDiv">
-    <h1>Welcome to the Student Sorter!!!!!!!!!!</h1>
+    <h1>Welcome to the Student Sorter!</h1>
     <CsvUploader labelMsg="Click here to upload the CSV file from google forms" onUploadedData={onUploadedData}/>
     {problems.length > 0 ? <ProblemsSection problems={problems}/> : null}
     <hr />
