@@ -52,14 +52,14 @@ export default function InstructionsScreen({onOk}:InstructionsScreenProps) {
         <h4>Important note: since randomness is involved in the sort, you won't necessarily get the same results running the sort multiple times with the same parameters.</h4>
         <h4>Therefore, you should download all the files you think you might need before running the sort again.</h4>
         <h4>You can also use the Output CSV Format Converter, if you need a different format and forgot to download it.</h4>
+
         <h2>How to use the Output CSV Format Converter</h2>
         <p>After downloading one or more of the files, you will probably make changes manually.</p>
         <p>You can use the CSV Format Converter to get versions of your modified file organized in different ways.</p>
         <p>You can access the CSV Format Converter from the start screen.</p>
         <p>We will assume that you have uploaded the origonal output to google sheets, and made changes.</p>
         <p>Next, download your new version. Do File{"->"}Download and then select Comma Separated Values (.csv)</p>
-        <p>Now, make sure your file has a proper name. The program needs particular names in order to know what it's working with.</p>
-        <p>Your modified file needs to have "activity-organized", "crew-organized", "student-organized", or "grade-organized" somewhere in it's name, depending on how it is organized</p>
+        <p>Your modified file's name needs to start with "activity-organized", "student-organized", "crew-organized", "crew-organized-with-grade", or "grade-organized", so the program knows which format it is in.</p>
         <p>Next, take the modified file and upload it to the CSV Format Converter screen.</p>
         <p>Something to keep in mind is that the program will store people's advisors and grades internally when you run the sort.</p>
         <p>If you add in students to a modified file and upload it to the reformatter, the new students' advisors and grades will be unknown. Therefore, they will just be put into an "Unknown Advisor" crew in the crew-oriented format, and grade -1 in the grade-oriented format, and you can move them manually. This has no effect on downloading the other formats.</p>
