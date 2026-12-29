@@ -1,0 +1,26 @@
+#optionScreenDiv {
+    width: fit-content;
+    margin: auto;
+    background-color: rgb(252, 200, 194);
+    border-radius: 5%;
+    padding: 1rem;
+}
+#optionScreenDoneButton {
+    font-size: 2rem;
+    border-radius: 20%;
+    border: 0.5rem inset black;
+    margin: 1rem;
+    display: block;
+}
+#optionScreenAddNewOverrideButton {
+    color: green;
+    font-size: 1rem;
+}
+.activityPriorityOverrideOption {
+    border: 2px dotted blue;
+    margin-top: 1rem;
+}
+.activityPriorityOverrideOption button {
+    size: 1rem;
+    color: red;
+}

@@ -1,0 +1,65 @@
+
+#unassignedStudentsMessage {
+    color: red;
+    background-color: rgb(201, 201, 201);
+    border: 1px solid black;
+    border-radius: 5%;
+    width:fit-content;
+}
+#downloadsDiv {
+    border: 2px solid green;
+    background-color: darkolivegreen;
+    width:fit-content;
+    padding-left: 1rem;
+    border-radius: 3%;
+}
+#downloadsDiv h2 {
+    margin: auto;
+    width: fit-content;
+    border-bottom: 1rem solid green;
+    color: yellow;
+    text-shadow: 0 0 0.5rem pink;
+}
+.saveButton {
+    font-size: 1rem;
+    margin: 1rem;
+    color: green;
+    background-color: yellow;
+    border: 1rem inset pink;
+}
+.saveButton:hover {
+    background-color: green;
+    color: yellow;
+    transform:rotateZ(4deg)
+}
+#statsDiv {
+    background-color: lightgreen;
+}
+#activityStatsDiv {
+    background-color: green;
+    padding-left: 0.5rem;
+}
+#activityStatsDiv p {
+    width: fit-content;
+}
+#activityStatsFlexboxDiv {
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+.activityStat:nth-child(odd) {
+    background-color: lightblue;
+}
+.activityStat {
+    border: 1px solid pink;
+    background-color: lightcyan;
+    margin: 0.5rem;
+    border-radius: 5%;
+    padding-left: 1rem;
+}
+.activityStat p {
+    background-color: lightblue;
+}
+.activityStat:nth-child(odd) p {
+    background-color: lightcyan;
+}

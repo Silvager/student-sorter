@@ -1,0 +1,10 @@
+#activitySizesList {
+    background-color: peachpuff;
+}
+#activitySizesList input {
+    margin-left: 0.2rem;
+    width: 4rem;
+}
+#activitySizesList label {
+    background-color: palegoldenrod;
+}

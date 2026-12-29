@@ -1,0 +1,10 @@
+.outputFormatterProblems {
+    color: red;
+    width: fit-content;
+    border: 1px solid red;
+}
+.formatterWarning {
+    color: orange;
+    border: 1px solid yellow;
+    background-color: grey;
+}
